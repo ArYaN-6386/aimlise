@@ -1,0 +1,6 @@
+{
+  "name": "aiml-lab14",
+  "version": "1.0.0",
+  "bin": {"aiml": "cli.js"},
+  "files": ["cli.js", "programs/*.py"]
+}
